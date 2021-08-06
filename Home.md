@@ -7,6 +7,6 @@
 
 ## 密码管理
 
-* [导入密码(支持第三方密码工具)](https://www.cloudpods.org/zh/docs/changelog/)
-* [分享密码](https://www.cloudpods.org/zh/docs/changelog/)
-* [导入分享](https://www.cloudpods.org/zh/docs/changelog/)
+* [导入密码(支持第三方密码工具)](https://github.com/dpasswd/client-windows/wiki/%E5%AF%86%E7%A0%81%E7%AE%A1%E7%90%86#%E5%AF%BC%E5%85%A5%E5%AF%86%E7%A0%81%E6%94%AF%E6%8C%81%E7%AC%AC%E4%B8%89%E6%96%B9%E5%AF%86%E7%A0%81%E5%B7%A5%E5%85%B7)
+* [分享密码](https://github.com/dpasswd/client-windows/wiki/%E5%AF%86%E7%A0%81%E7%AE%A1%E7%90%86#%E5%88%86%E4%BA%AB%E5%AF%86%E7%A0%81)
+* [导入分享](https://github.com/dpasswd/client-windows/wiki/%E5%AF%86%E7%A0%81%E7%AE%A1%E7%90%86#%E5%AF%BC%E5%85%A5%E5%88%86%E4%BA%AB)
